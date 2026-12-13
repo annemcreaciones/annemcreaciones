@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Estudio creativo en Morón y Palermo con envíos a todo el país. Indumentaria urbana, sastrería, kits escolares, empresariales y objetos personalizados con sublimación, DTF textil, DTF UV, TPU, bordado, accesorios y bisuteria." />
+  <meta name="robots" content="index, follow" />
+   <!-- URL canónica (cambiá por tu dominio real cuando esté online) -->
+  <link rel="canonical" href="https://www.annemecreaciones.com.ar/" />
+
+
+  <!-- Open Graph para redes sociales y WhatsApp -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="anneMCreaciones | Diseñamos y Creamos tu Marca" />
+  <meta property="og:description" content="Indumentaria urbana, sastrería, kits escolares, empresariales y objetos personalizados con sublimación, DTF textil, DTF UV, TPU, bordado, accesorios y bisuteria. Morón, Palermo y envíos a todo el país." />
+  <meta property="og:url" content="https://www.annemecreaciones.com.ar/" />
+  <meta property="og:locale" content="es_AR" />
+
+    <!-- Título y descripción para buscadores -->
+  <title>anneMCREACIONES | Indumentaria Personalizada, Bordado y Sublimación| Diseñamos y Creamos tu Marca</title>
+  
+  <!-- Tipografías: Principal Script (Great Vibes), Editorial (Playfair Display) y Secundaria Sans Serif (Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" type="image/png" sizes="512x512" href="./images/annemcreaciones.ico">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="./css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+   <!-- Datos estructurados JSON-LD (LocalBusiness) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "anneMCreaciones",
+    "description": "Estudio creativo especializado en indumentaria urbana, básicos, sastrería, kits escolares, empresariales y objetos personalizados con sublimación, DTF textil, DTF UV, TPU, bordado, accesorios y bisuteria.",
+    "areaServed": [
+      { "@type": "City", "name": "Morón" },
+      { "@type": "City", "name": "Buenos Aires" },
+      { "@type": "Country", "name": "Argentina" }
+    ],
+    "url": "https://www.annemcreaciones.com.ar/"
+  }
+  </script>
+
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#principal" class="brand-logo" aria-label="anneM CREACIONES Inicio">
+        <!-- SVG fiel al logo empresarial #logo1 -->
+       <img  class="loga"  src="./images/annemcreaciones.png" alt="Logo annemcreaciones" srcset="">
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#principal" data-i18n="nav_home">Principal</a></li>
+        <li><a href="#sobre-nosotros" data-i18n="nav_about">Sobre Nosotros</a></li>
+        <li><a href="#productos" data-i18n="nav_products">Productos</a></li>
+        <li><a href="#servicios" data-i18n="nav_services">Servicios</a></li>
+        <li><a href="#faq" data-i18n="nav_faq">Preguntas Frecuentes</a></li>
+        <li><a href="#contacto" data-i18n="nav_contact">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="lang-btn" id="langToggle" title="Cambiar Idioma">ES / EN</button>
+        <button class="cart-trigger" id="openCartBtn" aria-label="Abrir carrito">
+          🛍️
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <a href="#reserva" class="btn-primary nav-cta" data-i18n="nav_book">Reserva Tu Pedido</a>
+        <button class="mobile-toggle" id="mobileToggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= 1. SECCIÓN PRINCIPAL (HERO) ================= -->
+  <section class="hero" id="principal">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-eyebrow" data-i18n="hero_eyebrow">MORÓN • PALERMO • ENVÍOS A TODO EL PAÍS</span>
+        <span class="hero-script-accent">anneM <class="hero-n-accent">Creaciones</span>
+        <h1 data-i18n="hero_slogan">Diseñamos y Creamos tu Marca</h1>
+        <p data-i18n="hero_desc">
+          Estudio creativo especializado en indumentaria urbana, básicos, sastrería, kits escolares y objetos personalizados con Sublimación, DTF Textil, DTF UV, TPU y Bordado.
+        </p>
+        <div class="hero-buttons">
+          <a href="#reserva" class="btn-primary" data-i18n="hero_cta1">Reserva Tu Pedido</a>
+          <a href="#productos" class="btn-outline" data-i18n="hero_cta2">Explorar Colección</a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=1000&q=80" alt="Taller textil y diseño de indumentaria anneMCreaciones">
+        <div class="hero-floating-card">
+          <div class="floating-icon">✦</div>
+          <div class="floating-text">
+            <small data-i18n="hero_badge_sub">LANZAMIENTO LIMITADO</small>
+            <strong data-i18n="hero_badge_title">Kits Escolares & Tarjeta Fidelidad</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 2. SOBRE NOSOTROS ================= -->
+  <section class="about-section" id="sobre-nosotros">
+    <div class="about-content">
+      <h2 data-i18n="about_title">Cuando el Diseño se Encuentra con tu Identidad</h2>
+      <div class="about-line"></div>
+      <p data-i18n="about_p1">
+        Somos un taller creativo apasionados por la moda, los accesorios, el diseño textil personalizado, el streetwear y los detalles que cuentan una historia. En <strong>anneMCreaciones</strong> fusionamos técnica artesanal y tecnología de estampado de última generación.
+      </p>
+      <p data-i18n="about_p2">
+        Desde nuestros espacios en Morón y Palermo acompañamos a marcas independientes, empresas y familias: creamos desde kits empresariales, escolares, navideños y de carnavales personalizados desde lo mas basico hasta lo premium. Te ayudamos a diseñar tu marca. Contamos con un grupo amplio de accesorios en indumentaria y maroquineria.
+      </p>
+      <div class="about-footer-row">
+        <a href="#reserva" class="btn-light" data-i18n="about_cta">Cotizar Mi Proyecto</a>
+        <div class="social-links">
+          <a href="https://instagram.com/annemcreaciones" target="_blank" class="social-circle" aria-label="Instagram">IG</a>
+          <a href="https://facebook.com/annemcreaciones" target="_blank" class="social-circle" aria-label="Facebook">FB</a>
+          <a href="https://wa.me/+5491159074657" target="_blank" class="social-circle" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-media">
+      <span class="about-vertical-tag">ABOUT</span>
+      <img src="./images/nosotros.jpeg" alt="Moda urbana y diseño editorial anneMCreaciones">
+    </div>
+  </section>
+
+  <!-- ================= 3. POR QUÉ ELEGIRNOS ================= -->
+  <section class="why-us">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-tag" data-i18n="why_tag">EXCELENCIA EN CADA PRENDA</span>
+        <h2 class="section-title" data-i18n="why_title">Por Qué Elegirnos</h2>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-number">01.</div>
+          <h3 data-i18n="why_1_t">Calce & Moldería Real</h3>
+          <p data-i18n="why_1_d">Cortes contemporáneos en líneas unisex y mujer (8–65 años). Buzos oversize, camperas y básicos diseñados para brindar comodidad, caída impecable y libertad de movimiento.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-number">02.</div>
+          <h3 data-i18n="why_2_t">Calidad de Telas & Tintas</h3>
+          <p data-i18n="why_2_d">Trabajamos con algodón peinado, friza invisible y cordura de alta resistencia, combinados con tintas certificadas en Sublimación, DTF, TPU y Bordado que no se agrietan ni destiñen.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-number">03.</div>
+          <h3 data-i18n="why_3_t">Envíos Rápidos & Cambios</h3>
+          <p data-i18n="why_3_d">Retiro coordinado en Morón y Palermo o envíos a toda Argentina. Garantía de satisfacción y gestión ágil de cambios de talle en nuestras prendas de colección.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. SERVICIOS (CAROUSEL) ================= -->
+  <section class="services-section" id="servicios">
+    <div class="container">
+      <div class="services-header">
+        <h2 data-i18n="srv_title">Nuestros Servicios</h2>
+        <div class="divider"></div>
+        <p data-i18n="srv_sub">Soluciones integrales de personalización textil y rígida para marcas, eventos y uso diario.</p>
+      </div>
+
+      <div class="carousel-wrapper">
+        <button class="carousel-btn" id="prevSlide" aria-label="Anterior">‹</button>
+        
+        <div class="carousel-track" id="servicesTrack">
+          <!-- Servicio 1 -->
+          <article class="service-slide">
+            <img src="./images/summer 4.png" alt="remera verano">
+            <div class="service-body">
+              <div>
+                <span class="service-price-tag">Desde 9.470 ARS</span>
+                <h3>Sublimado Full Print</h3>
+                <p>Estampado de alta definición para indumentaria deportiva, streetwear, bolsas de compras, billeteras, tazas y platos. Colores vibrantes fundidos en el material.</p>
+              </div>
+              <a href="#reserva" class="btn-primary">Solicitar Presupuesto</a>
+            </div>
+          </article>
+
+          <!-- Servicio 2 -->
+          <article class="service-slide">
+            <img src="./images/rdfttextil.png" alt="Sublimado DTF Textil">
+            <div class="service-body">
+              <div>
+                <span class="service-price-tag">Desde 14.970 ARS</span>
+                <h3>Sublimado DTF Textil</h3>
+                <p>Transferencia digital ultra flexible y resistente para buzos, camperas, sastrería urbana, carteras y zapatillas sobre algodón o poliéster de cualquier color.</p>
+              </div>
+              <a href="#reserva" class="btn-primary">Solicitar Presupuesto</a>
+            </div>
+          </article>
+
+          <!-- Servicio 3 -->
+          <article class="service-slide">
+            <img src="./images/termo uv.jpeg" alt="DTF UV Termos y Notebooks">
+            <div class="service-body">
+              <div>
+                <span class="service-price-tag">Desde 8.790 ARS</span>
+                <h3>DTF UV (Superficies Rígidas)</h3>
+                <p>Personalización con relieve satinado y máxima resistencia al agua para termos, tazas, notebooks, cargadores, fundas de móviles y powerbanks.</p>
+              </div>
+              <a href="#reserva" class="btn-primary">Solicitar Presupuesto</a>
+            </div>
+          </article>
+
+          <!-- Servicio 4 -->
+          <article class="service-slide">
+            <img src="./images/cocina alta.jpeg" alt="Apliques TPU 3D">
+            <div class="service-body">
+              <div>
+                <span class="service-price-tag">Desde 12.340 ARS</span>
+                <h3>Apliques & Etiquetas TPU</h3>
+                <p>Etiquetas de goma con relieve 3D para colecciones streetwear, camperas técnicas, mochilas, billeteras y carteras de diseño, con un tamaño de 6.5 a 7 cm.</p>
+              </div>
+              <a href="#reserva" class="btn-primary">Solicitar Presupuesto</a>
+            </div>
+          </article>
+
+          <!-- Servicio 5 -->
+          <article class="service-slide">
+            <img src="./images/buzo parque1.jpeg" alt="Bordado Computarizado">
+            <div class="service-body">
+              <div>
+                <span class="service-price-tag">Desde 37.870 ARS</span>
+                <h3>Bordado de Alta Precisión</h3>
+                <p>Acabado sofisticado y eterno para uniformes, sastrería, buzos pesados, gorras y kits empresariales con hilos de brillo sedoso.</p>
+              </div>
+              <a href="#reserva" class="btn-primary">Solicitar Presupuesto</a>
+            </div>
+          </article>
+
+           <!-- Servicio 6 -->
+          <article class="service-slide">
+            <img src="./images/Brandin.png" alt="imgen corporativa diseño anneMCREACIONES">
+            <div class="service-body">
+              <div>
+                <span class="service-price-tag">Desde $298.570 ARS</span>
+                <h3>Creacion, Diseño y Digitalizacion Marca </h3>
+                <p>Plantilla corporativa "branding" Full Color en un proceso estratégico y creativo de construccion, de identidad de una marca para hacerla reconocible, relevante y valiosa en la mente de las personas a largo plazo..</p>
+              </div>
+              <a href="#reserva" class="btn-primary">Solicitar Presupuesto</a>
+            </div>
+          </article>
+           <!-- Servicio 7 -->
+          <article class="service-slide">
+            <img src="./images/etik.jpg" alt="Etiquetas Escolares">
+            <div class="service-body">
+              <div>
+                <span class="service-price-tag">Desde 14.670 ARS</span>
+                <h3>Etiquetas Personalizadas Escolares</h3>
+                <p>Etiquetas personalizadas escolares para cuadernos, termos, loncheras, lapices.</p>
+              </div>
+              <a href="#reserva" class="btn-primary">Solicitar Presupuesto</a>
+            </div>
+          </article>
+
+           <!-- Servicio 8 -->
+          <article class="service-slide">
+            <img src="./images/bolsasfris.jpeg" alt="Bolsas Empresariales por anneMCreaciones">
+            <div class="service-body">
+              <div>
+                <span class="service-price-tag">Desde 2.720 ARS</span>
+                <h3>Personalizado de Bolsas Empresariales </h3>
+                <p>Estampado de alta definición, bolsas de friselina, logo tu marca.</p>
+              </div>
+              <a href="#reserva" class="btn-primary">Solicitar Presupuesto</a>
+            </div>
+          </article>
+           <!-- Servicio 9 -->
+          <article class="service-slide">
+            <img src="./images/etirop.jpg" alt="Etiquetas escolares en Sublimado Textil diseñado por anneMCreaciones ">
+            <div class="service-body">
+              <div>
+                <span class="service-price-tag">Desde 9.970 ARS</span>
+                <h3>Etiqueta Para Ropa Escolar</h3>
+                <p> Combo de 15 Etiquetas Escolares Para Ropa Impresión DTF. Personalizada con Nombre y Apellido y Personaje. Miden 3×3 cm. Se Aplican con Plancha entre 10 a 15 Segundos. Nuevo Materia NO se sale. Son lavable. Se aplica Sobre todo tipo de Tela, incluido Toalla..</p>
+              </div>
+              <a href="#reserva" class="btn-primary">Solicitar Presupuesto</a>
+            </div>
+          </article>
+
+        </div>
+
+        <button class="carousel-btn" id="nextSlide" aria-label="Siguiente">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 5. PRODUCTOS ================= -->
+  <section class="products-section" id="productos">
+    <div class="container">
+      <div class="products-top">
+        <div>
+          <span class="section-tag">CATÁLOGO & EDICIONES LIMITADAS</span>
+          <h2 class="section-title" data-i18n="prod_title">Nuestros Productos</h2>
+        </div>
+        <p data-i18n="prod_sub">Agregá tus favoritos al carrito para coordinar personalización, retiro en Morón/Palermo o envío a domicilio.</p>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Renderizado dinámico con JS para sincronizar el carrito -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 6. PREGUNTAS FRECUENTES ================= -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-tag">FAQS</span>
+        <h2 class="section-title" data-i18n="faq_title">Preguntas Frecuentes</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Cuál es la cantidad mínima para realizar un pedido personalizado?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Podés encargar desde 1 sola unidad para regalos, kits escolares o uso personal, hasta producciones mayoristas para marcas de ropa, empresas y eventos.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Como hago el pedido?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Seleccionas los productos que deseas pedir y los agregas al carro de compras, una vez allí se te envia el procedimiento para el pago y el envio. Si es una
+            Reserva de igual forma seleccionas el producto a reservar, para comenzar la fabricación y preparacion del producto(s) se tiene que abonar el 50% del valor del mismo.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Cómo obtengo la Tarjeta de Fidelidad Edición Limitada?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Con cualquier compra o reserva superior a $250.000 ARS recibís tu Tarjeta de Fidelidad digital con 15% OFF en próximas compras y acceso anticipado a kits empresariales, escolares, carnavaleros, navideños.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Qué técnica recomiendan entre DTF Textil, Sublimado, TPU y Bordado?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Para remeras de algodón oscuras o claras y buzos, el DTF Textil y el Bordado son ideales. Para prendas deportivas blancas y tazas usamos Sublimado; para termos y celulares aplicamos DTF UV; y para marcas streetwear recomendamos parches TPU.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Cuáles son los tiempos de entrega y zonas de retiro?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Los productos en stock se entregan en 48 a 72 hs hábiles. Los pedidos personalizados demoran de 5 a 8 días hábiles. Podés retirar sin cargo en Morón o Palermo, o recibir por correo en toda Argentina.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Realizan kits escolares, productos navideños e indumentaria carnavalera?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            ¡Sí! Diseñamos packs temáticos a medida: mochilas, cartucheras, vasos, prendedores, velas personalizadas, remeras y buzos para comparsas, escuelas y fiestas.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 7. RESERVA DE SERVICIO O PRODUCTO ================= -->
+  <section class="booking-section" id="reserva">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-tag">PEDIDOS A MEDIDA</span>
+        <h2 class="section-title">Reserva tu Producto o Servicio en 3 Pasos</h2>
+      </div>
+
+      <div class="booking-grid">
+        <div>
+          <div class="steps-card">
+            <div class="step-row">
+              <div class="step-num">01</div>
+              <div>
+                <strong>Elegí tu producto o técnica</strong>
+                <p style="font-size:0.88rem; color:var(--text-muted);">Seleccioná kits escolares, indumentaria o servicio de estampado/bordado.</p>
+              </div>
+            </div>
+            <div class="step-row">
+              <div class="step-num">02</div>
+              <div>
+                <strong>Completá tus datos y fecha</strong>
+                <p style="font-size:0.88rem; color:var(--text-muted);">Indicanos cantidades, talles o si querés activar tu Tarjeta Fidelidad.</p>
+              </div>
+            </div>
+            <div class="step-row">
+              <div class="step-num">03</div>
+              <div>
+                <strong>Confirmación directa por WhatsApp</strong>
+                <p style="font-size:0.88rem; color:var(--text-muted);">Revisamos tu diseño y te enviamos la muestra digital antes de producir.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hours-card">
+            <h3>Horario de Atención</h3>
+            <div class="hours-row"><span>Lunes a Viernes</span><span>9:00 AM – 20:00 PM</span></div>
+            <div class="hours-row"><span>Sábados</span><span>10:00 AM – 18:00 PM</span></div>
+            <div class="hours-row"><span>Domingos y Feriados</span><span>Atención Online</span></div>
+          </div>
+        </div>
+
+        <div class="booking-form-card">
+          <h3>Completa tu Reserva</h3>
+          <form id="reservationForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label>Nombre Completo *</label>
+                <input type="text" id="resName" placeholder="Ej. Camila Fernández" required>
+              </div>
+              <div class="form-group">
+                <label>Correo Electrónico *</label>
+                <input type="email" id="resEmail" placeholder="camila@ejemplo.com" required>
+              </div>
+              <div class="form-group">
+                <label>Teléfono / WhatsApp *</label>
+                <input type="tel" id="resPhone" placeholder="+54 9 11 1234-5678" required>
+              </div>
+              <div class="form-group">
+                <label>Producto o Servicio *</label>
+                <select id="resService" required>
+                  <option value="Kit Escolar Personalizado">Kit Escolar Personalizado</option>
+                  <option value="Buzo Hoodie Streetwear Sol de Mayo Argentina">Buzo Hoodie Streetwear Sol de Mayo Argentina</option>
+                  <option value="Mochila Urbana Premium">Mochila Urbana Premium</option>
+                  <option value="Set Matero Completo Mate">Set Matero Completo Mate</option>
+                  <option value="Pack Set Empresa">Pack Set Empresa</option>
+                  <option value="Colección Navideña">Colección Navideña</option>
+                  <option value="Remera Estampada Cozaron">Remera Estampada Cozaron</option>
+                  <option value="Etiquetas Escolares">Etiquetas Escolares</option>
+                  <option value="Prendedores Fashion">Prendedores Fashion</option>
+                  <option value="Sublimado Full Print">Sublimado Full Print</option>
+                  <option value="Plancha DTF UV">Plancha DTF UV</option>
+                  <option value="Apliques & Etiquetas TPU">Apliques & Etiquetas TPU</option>
+                  <option value="Bordado de Alta Precisión">Bordado de Alta Precisión</option>
+                  <option value="Creacion, Diseño y Digitalizacion Marca">Creacion, Diseño y Digitalizacion Marca</option>
+                  <option value="Personalizado de Bolsas Empresariales">Personalizado de Bolsas Empresariales</option>
+                  <option value="Plancha DTF UV">Etiqueta Para Ropa Escolar</option>
+                  <option value="Tarjeta Fidelidad Limitada">Tarjeta Fidelidad Limitada</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Fecha Estimada de Entrega *</label>
+                <input type="date" id="resDate" required>
+              </div>
+              <div class="form-group">
+                <label>Punto de Retiro / Envío *</label>
+                <select id="resLocation">
+                  <option value="Retiro Morón (Zona Oeste)">Retiro Morón (Zona Oeste)</option>
+                  <option value="Punto Palermo (CABA)">Punto Palermo (CABA)</option>
+                  <option value="Envío a Domicilio (Argentina)">Envío a Domicilio (Argentina)</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label>Detalles del Diseño, Talles o Cantidades</label>
+                <textarea id="resNotes" rows="3" placeholder="Contanos colores, talles, nombre para estampar o idea de tu marca..."></textarea>
+              </div>
+              <div class="form-group full">
+                <button type="submit" class="btn-primary" style="width:100%; padding:15px;">Confirmar Reserva por WhatsApp</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 8. LO QUE NOS DIFERENCIA ================= -->
+  <section class="diff-section" id="diferenciales">
+    <div class="container diff-grid">
+      <div>
+        <span class="section-tag" style="color:var(--dusty-rose);">IDENTIDAD & OFICIO</span>
+        <h2 class="diff-title">Lo Que Nos Diferencia</h2>
+        <p class="diff-sub">Cada pieza combina curaduría estética, asesoramiento cercano y terminaciones de nivel boutique.</p>
+
+        <div class="diff-item">
+          <div class="diff-icon">✂️</div>
+          <div>
+            <h4>Diseño & Muestra Digital Previa</h4>
+            <p>Antes de estampar o bordar, preparamos una vista previa real de cómo quedará tu logo, kit escolar o prenda.</p>
+          </div>
+        </div>
+
+        <div class="diff-item">
+          <div class="diff-icon">🎨</div>
+          <div>
+            <h4>Versatilidad Multi-Técnica</h4>
+            <p>Integramos DTF textil, UV, sublimación, TPU y bordado en un mismo lugar para vestir tanto a tu equipo como tus accesorios.</p>
+          </div>
+        </div>
+
+        <div class="diff-item">
+          <div class="diff-icon">💳</div>
+          <div>
+            <h4>Programa Tarjeta Fidelidad Limitada</h4>
+            <p>Premiamos tu confianza con beneficios exclusivos, descuentos acumulables y regalos sorpresa en fechas especiales.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="diff-media">
+        <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=900&q=80" alt="Detalle de confección y estampado en taller anneM">
+        <div class="diff-quote-box">
+          <p>"Encargamos los kits escolares de mis dos hijos y los buzos bordados para nuestro estudio. La calidad de las telas y los colores superó todo."</p>
+          <div class="diff-quote-footer">
+            <span>— Sofía Martínez, Morón</span>
+            <span>★★★★★</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 9. RESEÑAS ================= -->
+  <section class="reviews-section" id="resenas">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-tag">CLIENTES FELICES</span>
+        <h2 class="section-title">Lo Que Dicen Quienes Nos Eligen</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div>
+            <div class="stars">★★★★★</div>
+            <p>"Los buzos oversize con apliques TPU quedaron increíbles para el lanzamiento de mi marca en Palermo. Excelente calce y cumplimiento."</p>
+          </div>
+          <div class="reviewer">
+            <strong>Valentina Gómez</strong>
+            <span>Palermo, CABA</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div>
+            <div class="stars">★★★★★</div>
+            <p>"Compré el Kit Escolar completo y un termo con DTF UV. Pasaron meses de uso diario y el nombre sigue intacto como el primer día."</p>
+          </div>
+          <div class="reviewer">
+            <strong>Luciana Pereyra</strong>
+            <span>Morón, Buenos Aires</span>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div>
+            <div class="stars">★★★★★</div>
+            <p>"La atención personalizada por WhatsApp hace toda la diferencia. Me asesoraron con los bordados de las camperas y sumé mi tarjeta de fidelidad."</p>
+          </div>
+          <div class="reviewer">
+            <strong>Martín Acosta</strong>
+            <span>Ramos Mejía, Buenos Aires</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 10. GALERÍA DE TRABAJOS ================= -->
+  <section class="gallery-section" id="galeria">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-tag">PORTFOLIO REAL</span>
+        <h2 class="section-title">Galería de Trabajos a Clientes</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="./images/Ferplay.png" alt="Remeras estampadas streetwear"></div>
+        <div class="gallery-item"><img src="./images/compra.png" alt="Tote bags personalizadas"></div>
+        <div class="gallery-item"><img src="./images/dropshop.jpeg" alt="Tazas y termos DTF UV"></div>
+        <div class="gallery-item"><img src="./images/world padel.jpeg" alt="Mochilas y kits escolares"></div>
+         <div class="gallery-item"><img src="./images/Remera colapinto mujer.png" alt="Remeras estampadas streetwear"></div>
+        <div class="gallery-item"><img src="./images/paxx.png" alt="Tote bags personalizadas"></div>
+        <div class="gallery-item"><img src="./images/camiseta navi 2.jpg" alt="Tazas y termos DTF UV"></div>
+        <div class="gallery-item"><img src="./images/mochilatravel.png" alt="Mochilas y kits escolares"></div>
+     
+      </div>
+
+      <div class="gallery-cta-banner">
+        <div>
+          <h3>¿Listo para darle vida a tu próxima idea?</h3>
+          <p>Reservá hoy tu producción personalizada o pedí tu Tarjeta Fidelidad Limitada.</p>
+        </div>
+        <a href="#reserva" class="btn-primary">Reservar Mi Pedido Ahora</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 11. CONTACTO (4 SUBSECCIONES VERTICALES) ================= -->
+  <footer class="footer-contact" id="contacto">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Subsección 1: Logo y Redes -->
+        <div class="footer-col">
+          <a href="#principal" style="display:inline-block; background:var(--warm-ivory); padding:8px 14px; border-radius:12px;">
+            <img class="logaf" src="./images/annemcreaciones.png" alt="" srcset="">
+          </a>
+          <p class="footer-slogan">Diseñamos y Creamos tu Marca. Indumentaria, kits escolares y objetos personalizados con identidad.</p>
+          <div class="social-links">
+            <a href="https://instagram.com/annemcreaciones" target="_blank" class="social-circle" title="Instagram">IG</a>
+            <a href="https://facebook.com/annemcreaciones" target="_blank" class="social-circle" title="Facebook">FB</a>
+            <a href="https://wa.me/+5491159074657" target="_blank" class="social-circle" title="WhatsApp">WA</a>
+          </div>
+        </div>
+
+        <!-- Subsección 2: Enlaces Rápidos -->
+        <div class="footer-col">
+          <h4>Enlaces Rápidos</h4>
+          <ul class="footer-links-list">
+            <li><a href="#principal">Principal</a></li>
+            <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#faq">Preguntas Frecuentes</a></li>
+            <li><a href="#reserva">Reserva Tu Pedido</a></li>
+            <li><a href="#diferenciales">Lo Que Nos Diferencia</a></li>
+            <li><a href="#resenas">Reseñas</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <!-- Subsección 3: Contacto -->
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <div class="contact-detail">✉️ <span>annemcreaciones@gmail.com</span></div>
+          <div class="contact-detail">📞 <span>+54 9 11 5907-4657</span></div>
+          <div class="contact-detail">📍 <span>Morón, Provincia de Buenos Aires, Argentina</span></div>
+          <div class="contact-detail">📍 <span>Punto de Entrega Palermo, CABA</span></div>
+        </div>
+
+        <!-- Subsección 4: Novedades y Eventos -->
+        <div class="footer-col">
+          <h4>Novedades y Eventos</h4>
+          <p style="font-size:0.88rem; color:var(--soft-gray);">Suscribite para recibir lanzamientos de kits escolares, combos navideñas y acceso a la Tarjeta Fidelidad.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsEmail" placeholder="tu@correo.com" required>
+            <button type="submit" class="btn-primary">Suscribirme</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 anneM Creaciones. Todos los derechos reservados.</span>
+        <span>Morón • Palermo • Argentina</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= BOTÓN FLOTANTE WHATSAPP ================= -->
+  <a href="https://wa.me/+5491159074657?text=Hola%20anneM%20Creaciones!%20Quisiera%20hacer%20una%20consulta." target="_blank" class="whatsapp-float">
+    <span>💬</span> WhatsApp Directo
+  </a>
+
+  <!-- ================= DRAWER DEL CARRITO ================= -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3 style="font-family:var(--font-serif);">Tu Carrito</h3>
+      <button id="closeCartBtn" style="background:none; border:none; font-size:1.5rem; cursor:pointer;">✕</button>
+    </div>
+    <div class="cart-items" id="cartItemsContainer">
+      <p style="color:var(--text-muted); text-align:center; margin-top:40px;">Tu carrito está vacío.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total Estimado:</span>
+        <span id="cartTotal">$0</span>
+      </div>
+      <button class="btn-primary" id="checkoutWhatsappBtn" style="width:100%; padding:14px;">
+        Enviar Pedido por WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <script>
+    // Catálogo de Productos
+    const products = [
+      {
+        id: 1,
+        title: "Kit Escolar Completo",
+        price: 38470,
+        desc: "et Jardín Con Taza, Botella Y Contenedor Plástico, Toalla, Mantel + Plancha de 3 Etiquetas.",
+        img: "./images/kitjar.png"
+      },
+      {
+        id: 2,
+        title: "Buzo Hoodie Streetwear Sol de Mayo Argentina",
+        price: 55770,
+        desc: "Fabricado en Friza Invisible Pesada Algodón / Poliester Interior Frizado para una excelente suavidad. Puños, Cuello y Cintura son de Rib Elastizado. Costuras de refuerzo en hombros y siza, con Bolsillo Canguro.",
+        img: src="./images/buzo parque1.jpeg"
+      },
+      {
+        id: 3,
+        title: "Mochila Urbana Premium",
+        price: 74870,
+        desc: "Mochila reforzada hecha de poliéster,Tiene 3 compartimentos y bolsillo para botellas.Cuenta con salida para auriculares y puerto USB..",
+        img: "./images/mochilatravel.png"
+      },
+      {
+        id: 4,
+        title: "Set Matero Completo Mate Con Tapa, Termo, Yerbero Y Bombilla ",
+        price: 87970,
+        desc: "Acero inoxidable y cerámica intervenidos con gráfica resistente al agua y al roce.",
+        img: "./images/setmate.jpeg"
+      },
+      {
+        id: 5,
+        title: "Pack Set Empresa",
+        price: 79930,
+        desc: "Kit Empresa Viene acompañado de 5 productos para llegar a cada cliente y dar a conocer tu marca .",
+        img: "./images/setempresa.jpeg"
+      },
+      {
+        id: 6,
+        title: "Remera Navideña Reno",
+        price: 19870,
+        desc: "Remera temática navideña, estampado en DTF Textil Full Color Colores Rojo, Negro, Blanco.",
+        img: "./images/camiseta navi 2.jpg"
+      },
+       {
+        id: 7,
+        title: "Remera Estampada Cozaron Por el Futbol",
+        price: 19870,
+        desc: "Remera de algodón premium, con estampa en DTF Textil full Color.",
+        img: "./images/corazonarg.jpeg"
+      },
+       {
+        id: 8,
+        title: "Etiquetas Escolares",
+        price: 14670,
+        desc: "Kit de etiquetas personalizadas escolares, asi puedes identificar cada uno de los objetos.",
+        img: "./images/etik.jpg"
+      },
+       {
+        id: 9,
+        title: "Prendedores Fashion annemcreaciones",
+        price: 22670,
+        desc: "Prendedor en figuras y animales con acabados profesionales. Un solo accesorio, mil formas de usarlo",
+        img: "./images/prend.jpg"
+      }
+    ];
+
+    let cart = [];
+
+    // Renderizar Productos
+    const productsGrid = document.getElementById('productsGrid');
+    products.forEach(prod => {
+      const card = document.createElement('article');
+      card.className = 'product-card';
+      card.innerHTML = `
+        <div class="product-img-wrap">
+          <img src="${prod.img}" alt="${prod.title}">
+          <span class="price-pill">$${prod.price.toLocaleString('es-AR')}</span>
+        </div>
+        <div class="product-info">
+          <div>
+            <h3>${prod.title}</h3>
+            <p>${prod.desc}</p>
+          </div>
+          <button class="btn-add-cart" onclick="addToCart(${prod.id})">+ AGREGAR</button>
+        </div>
+      `;
+      productsGrid.appendChild(card);
+    });
+
+    // Lógica del Carrito
+    function addToCart(id) {
+      const item = products.find(p => p.id === id);
+      const existing = cart.find(c => c.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...item, qty: 1 });
+      }
+      updateCartUI();
+      openCart();
+    }
+
+    function changeQty(id, delta) {
+      const index = cart.findIndex(c => c.id === id);
+      if (index > -1) {
+        cart[index].qty += delta;
+        if (cart[index].qty <= 0) cart.splice(index, 1);
+      }
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const container = document.getElementById('cartItemsContainer');
+      const countEl = document.getElementById('cartCount');
+      const totalEl = document.getElementById('cartTotal');
+
+      const totalQty = cart.reduce((acc, item) => acc + item.qty, 0);
+      const totalPrice = cart.reduce((acc, item) => acc + item.price * item.qty, 0);
+
+      countEl.textContent = totalQty;
+      totalEl.textContent = `$${totalPrice.toLocaleString('es-AR')} ARS`;
+
+      if (cart.length === 0) {
+        container.innerHTML = '<p style="color:var(--text-muted); text-align:center; margin-top:40px;">Tu carrito está vacío.</p>';
+        return;
+      }
+
+      container.innerHTML = cart.map(item => `
+        <div class="cart-item-row">
+          <img src="${item.img}" alt="${item.title}">
+          <div class="cart-item-meta">
+            <strong style="font-size:0.95rem;">${item.title}</strong>
+            <div style="font-size:0.85rem; color:var(--burgundy); font-weight:700;">$${(item.price * item.qty).toLocaleString('es-AR')}</div>
+            <div class="cart-qty-controls">
+              <button class="qty-btn" onclick="changeQty(${item.id}, -1)">-</button>
+              <span>${item.qty}</span>
+              <button class="qty-btn" onclick="changeQty(${item.id}, 1)">+</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Drawer Controls
+    const cartDrawer = document.getElementById('cartDrawer');
+    const cartOverlay = document.getElementById('cartOverlay');
+    const openCart = () => { cartDrawer.classList.add('open'); cartOverlay.classList.add('open'); };
+    const closeCart = () => { cartDrawer.classList.remove('open'); cartOverlay.classList.remove('open'); };
+
+    document.getElementById('openCartBtn').addEventListener('click', openCart);
+    document.getElementById('closeCartBtn').addEventListener('click', closeCart);
+    cartOverlay.addEventListener('click', closeCart);
+
+    // Enviar Carrito a WhatsApp
+    document.getElementById('checkoutWhatsappBtn').addEventListener('click', () => {
+      if (cart.length === 0) return alert('Agregá al menos un producto al carrito.');
+      let msg = 'Hola *anneM Creaciones*! Quisiera realizar el siguiente pedido:\n\n';
+      cart.forEach(item => {
+        msg += `• ${item.qty}x ${item.title} ($${(item.price * item.qty).toLocaleString('es-AR')})\n`;
+      });
+      const total = cart.reduce((acc, i) => acc + i.price * i.qty, 0);
+      msg += `\n*Total estimado:* $${total.toLocaleString('es-AR')} ARS`;
+      window.open(`https://wa.me/+5491159074657?text=${encodeURIComponent(msg)}`, '_blank');
+    });
+
+    // Carrusel Servicios
+    const track = document.getElementById('servicesTrack');
+    document.getElementById('nextSlide').addEventListener('click', () => {
+      track.scrollBy({ left: 380, behavior: 'smooth' });
+    });
+    document.getElementById('prevSlide').addEventListener('click', () => {
+      track.scrollBy({ left: -380, behavior: 'smooth' });
+    });
+
+    // Acordeón Preguntas Frecuentes
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.parentElement.classList.toggle('active');
+      });
+    });
+
+    // Formulario de Reserva -> WhatsApp
+    document.getElementById('reservationForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('resName').value;
+      const service = document.getElementById('resService').value;
+      const date = document.getElementById('resDate').value;
+      const loc = document.getElementById('resLocation').value;
+      const notes = document.getElementById('resNotes').value;
+
+      const msg = `Hola *anneM Creaciones*! Quiero reservar un pedido:\n• *Nombre:* ${name}\n• *Servicio/Producto:* ${service}\n• *Fecha estimada:* ${date}\n• *Entrega:* ${loc}\n• *Detalles:* ${notes || 'Sin notas adicionales'}`;
+      window.open(`https://wa.me/+5491159074657?text=${encodeURIComponent(msg)}`, '_blank');
+    });
+
+    // Newsletter
+    document.getElementById('newsletterForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('¡Gracias por suscribirte a anneM Creaciones! Pronto recibirás novedades sobre nuestros kits escolares y Tarjeta Fidelidad.');
+      e.target.reset();
+    });
+
+    // Menú Móvil
+    document.getElementById('mobileToggle').addEventListener('click', () => {
+      document.getElementById('navLinks').classList.toggle('active');
+    });
+
+    // Cambio de Idioma ES / EN
+    let currentLang = 'es';
+    const translations = {
+      en: {
+        nav_home: "Home",
+        nav_about: "About Us",
+        nav_products: "Products",
+        nav_services: "Services",
+        nav_faq: "FAQ",
+        nav_contact: "Contact",
+        nav_book: "Book Order",
+        hero_eyebrow: "MORÓN • PALERMO • ARGENTINA SHIPPING",
+        hero_slogan: "We Design and Create Your Brand",
+        hero_desc: "Creative studio specializing in streetwear, basics, tailoring, school kits, and custom items using Sublimation, Textile DTF, UV DTF, TPU, and Embroidery.",
+        hero_cta1: "Book Your Order",
+        hero_cta2: "Explore Collection",
+        hero_badge_sub: "LIMITED EDITION",
+        hero_badge_title: "School Kits & Loyalty Card",
+        about_title: "Where Design Meets Your Identity",
+        about_cta: "Quote My Project",
+        why_tag: "EXCELLENCE IN EVERY GARMENT",
+        why_title: "Why Choose Us",
+        srv_title: "Our Services",
+        srv_sub: "Comprehensive textile and hard-surface customization for brands, events, and everyday wear.",
+        prod_title: "Our Products",
+        prod_sub: "Add your favorites to the cart to coordinate customization, pickup in Morón/Palermo, or delivery.",
+        faq_title: "Frequently Asked Questions"
+      },
+      es: {
+        nav_home: "Principal",
+        nav_about: "Sobre Nosotros",
+        nav_products: "Productos",
+        nav_services: "Servicios",
+        nav_faq: "Preguntas Frecuentes",
+        nav_contact: "Contacto",
+        nav_book: "Reserva Tu Pedido",
+        hero_eyebrow: "MORÓN • PALERMO • ENVÍOS A TODO EL PAÍS",
+        hero_slogan: "Diseñamos y Creamos tu Marca",
+        hero_desc: "Estudio creativo especializado en indumentaria urbana, básicos, sastrería, kits escolares y objetos personalizados con Sublimación, DTF Textil, DTF UV, TPU y Bordado.",
+        hero_cta1: "Reserva Tu Pedido",
+        hero_cta2: "Explorar Colección",
+        hero_badge_sub: "LANZAMIENTO LIMITADO",
+        hero_badge_title: "Kits Escolares & Tarjeta Fidelidad",
+        about_title: "Cuando el Diseño se Encuentra con tu Identidad",
+        about_cta: "Cotizar Mi Proyecto",
+        why_tag: "EXCELENCIA EN CADA PRENDA",
+        why_title: "Por Qué Elegirnos",
+        srv_title: "Nuestros Servicios",
+        srv_sub: "Soluciones integrales de personalización textil y rígida para marcas, eventos y uso diario.",
+        prod_title: "Nuestros Productos",
+        prod_sub: "Agregá tus favoritos al carrito para coordinar personalización, retiro en Morón/Palermo o envío a domicilio.",
+        faq_title: "Preguntas Frecuentes"
+      }
+    };
+
+    document.getElementById('langToggle').addEventListener('click', () => {
+      currentLang = currentLang === 'es' ? 'en' : 'es';
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[currentLang][key]) {
+          el.textContent = translations[currentLang][key];
+        }
+      });
+    });
+  </script>
+</body>
+</html>
